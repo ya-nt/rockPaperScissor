@@ -49,3 +49,20 @@ function playRound(){
     }
     return;
 }
+
+function playGame(){
+    for (let i=0;i<5;i++){
+        playRound();
+        console.log(`Your Score: ${humanScore}\nComputer Score: ${computerScore}`);
+    }
+
+    if (humanScore>computerScore){
+        console.log("Congrats you won the game!");
+    }
+    else if (humanScore<computerScore){
+        console.log("You Lose!");
+    }
+    else {
+        console.log("Tie");
+    }
+}
